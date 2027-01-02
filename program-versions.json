@@ -2,8 +2,8 @@
   "antigravity-cli": {
     "from": "antigravity",
     "version": "1.6.8",
-    "build": "5104490874011648",
-    "hash": "sha256-9pmuZw2DrlUF52b/p9ykKpVQq+GwGprJF71DfWsw0a4="
+    "build": "6591656015822848",
+    "hash": "sha256-AC0bAeRVqNGCh16lBJDMbpsvIiup2/X6+bUEoldywxI="
   },
   "brailleblaster": {
     "from": "releases",
